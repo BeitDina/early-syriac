@@ -2,7 +2,8 @@
 
 The font is hosted at GitHub at https://github.com/beitdina/early-syriac
 
-Copyright: Copyright: Copyright (C) 2026 The BeitDina Team (https://github.com/beitdina/nabataean-aramic\n\nSamaritan-Aramaic Font with Early Imperial Aramaic artistic influences from Petra. (cca. 920-270 BCE). 
+Copyright: Copyright: Copyright (C) 2026 The BeitDina Team (https://github.com/beitdina/nabataean-aramic 
+and Samaritan-Aramaic Font with Early Imperial Aramaic artistic influences from Petra. (cca. 920-270 BCE). 
 
 Also Nabataean-Aramaic Font with Proto-Sianitic and Nabataean-Aramaic artistic influences from Sinai, Syria and Israel..
 Also Official Aramaic Font of writing around 330-260 BCE preserved in Israel and Levanon, with Official Aramaic artistic influences. 
@@ -12,9 +13,19 @@ Also Imperial Aramaic Font with Early Imperial Aramaic artistic influences (cca.
 
 +
 
-Created with FontForge 20230101 at Fri Jul 24 05:03:14 2026 by Florin Ciprian Bodin aka orynider @ github.com/beitdina/early-aramaic original based on Cardo with SIL Open Font License, \nand some glyphs based on Noto Imperial Aramaic and Noto Samaritan made by The Not Noto Project Authors (https://github.com/notofonts/imperial-aramaic) and some portions of font metrics are based on GNU-GPL version and MIT License of Keter Aram Tzova by Yoram Knat 
-who used Hebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson.\n \nThis layout logic for Biblical Hebrew is open source software under the MIT License; for details  contact copyright holders at <license@tiro.com>, \nSome syriac glyphs are under Copyright 2022 by The Noto Project Authors (https://github.com/notofonts/syriac)\n\nAlso Sans Early-Syriac is under Copyright (C) 2026 by BeitDina.NET Team (https://github.com/beitdina/early-syriac), and 2023 by The Noto Project Authors (https://github.com/notofonts/syriac).
-FontLog: "*In 15 September 2026 made version 0.0.1 by Florin Ciprian Bodin;+AAoA*In 3 September 2023 made version 0.0.2; Added Edessa Tower Aleph, Beit, Gamel, Dalet;+AAoA"
+Created with FontForge 20230101 at Fri Jul 24 05:03:14 2026 by Florin Ciprian Bodin aka orynider @ github.com/beitdina/early-aramaic original based on Cardo with SIL Open Font License, 
+and some glyphs based on Noto Imperial Aramaic 
+and Noto Samaritan made by The Not Noto Project Authors (https://github.com/notofonts/imperial-aramaic) 
+and some portions of font metrics are based on GNU-GPL version and MIT License of Keter Aram Tzova by Yoram Knat 
+who used Hebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson.
+
+This layout logic for Biblical Hebrew is open source software under the MIT License; for details  contact copyright holders at <license@tiro.com>, \nSome syriac glyphs are under Copyright 2022 by The Noto Project Authors (https://github.com/notofonts/syriac)
+
+Also Sans Early-Syriac is under Copyright (C) 2026 by BeitDina.NET Team (https://github.com/beitdina/early-syriac), and 2023 by The Noto Project Authors (https://github.com/notofonts/syriac).
+
+FontLog: "*In 15 September 2026 made version 0.0.1 by Florin Ciprian Bodin;
+
++AAoA*In 3 September 2023 made version 0.0.2; Added Edessa Tower Aleph, Beit, Gamel, Dalet; +AAoA"
 
 SreenShouts:
 1). Syriac with Noto Font and Underline versus Early Syriac with our font that can be ignored in Libre Office at Profiling and Grammar Check.
