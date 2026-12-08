@@ -1,4 +1,4 @@
-# Early Syriac imported from Noto Syriac and Cardo and Nabatean Aramaic. 
+# Early Syriac Font imported from Noto Syriac and Cardo and Nabatean Aramaic. 
 
 The font is hosted at GitHub at https://github.com/beitdina/early-syriac
 
@@ -33,7 +33,7 @@ SreenShouts:
 2) Exercises:
 ![Sample](https://github.com/BeitDina/early-syriac/blob/5d77a69180a9471a9d8420cef6bed1da29df7a64/documentation/Exercise-C_054_08122026_131855.jpg)
 
-!(Sample)[https://github.com/BeitDina/early-syriac/blob/main/documentation/Exercise-U_049_08122026_131146.jpg)
+![Sample][https://github.com/BeitDina/early-syriac/blob/main/documentation/Exercise-U_049_08122026_131146.jpg)
 
 ## License
 
