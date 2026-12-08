@@ -37,6 +37,8 @@ SreenShouts:
 
 ![Sample](https://github.com/BeitDina/early-syriac/blob/bed6ebf41a283ccc583e16de655966f6c299373e/documentation/Exercise-H_052_08122026_131441.jpg)
 
+![Sample](https://github.com/BeitDina/early-syriac/blob/07a7be4a1b638d4a751486fd6088cc104618ac75/documentation/Exercise-I_056_08122026_132055.jpg)
+
 ## License
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
