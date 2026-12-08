@@ -30,6 +30,8 @@ FontLog: "*In 15 September 2026 made version 0.0.1 by Florin Ciprian Bodin;
 SreenShouts:
 1). Syriac with Noto Font and Underline versus Early Syriac with our font that can be ignored in Libre Office at Profiling and Grammar Check.
 ![Sample](https://github.com/BeitDina/early-syriac/blob/main/documentation/Noto-Sans-Syriac-Light-versus-Sans-Early-Syriac-Regular-019_26102026_John-7-verse-29.jpg)
+2) Exercises:
+![Sample](https://github.com/BeitDina/early-syriac/blob/5d77a69180a9471a9d8420cef6bed1da29df7a64/documentation/Exercise-C_054_08122026_131855.jpg)
 
 ## License
 
